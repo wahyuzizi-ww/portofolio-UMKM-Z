@@ -37,8 +37,10 @@ header a{text-decoration:none;font-weight:500}nav{display:flex;gap:26px}.lg{disp
 section.c{padding:84px 20px}section.c.alt{background:#fff}section.d{background:var(--dk);color:#fff}
 .st{text-align:center;margin-bottom:38px}.st h2{font-size:clamp(30px,4vw,42px)}.st h2:after{content:"";display:block;width:56px;height:4px;border-radius:2px;background:var(--pr);margin:10px auto 14px}.st p{color:var(--t2);max-width:680px;margin:auto}.d .st p{color:#D9C9E3}
 .card{background:#fff;border-radius:22px;padding:26px;box-shadow:0 6px 24px #2516330f}.alt .card{background:var(--cr);box-shadow:none}.d .card{background:#2A1B38;box-shadow:none}
-.g2{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.g5{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.g5{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+@media(max-width:960px){.g4{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:900px){.g2,.g3,.g5{grid-template-columns:1fr}}
+@media(max-width:600px){.g4{grid-template-columns:1fr}}
 .card h3{font-size:18px;margin-bottom:12px;color:var(--pl)}.d .card h3{color:#F3AD92}.card ul{padding-left:18px;color:var(--t2)}.d .card ul,.d .card p{color:#D9C9E3}.card li{margin:5px 0;font-size:15px}
 .sub{font:600 22px Poppins;margin:48px 0 16px;color:var(--pl)}.d .sub{color:#F3AD92}
 .emb{margin-top:16px;position:relative;border-radius:28px;overflow:hidden;background:#1e1e1e;border:1px solid var(--bd);aspect-ratio:16/9;box-shadow:0 10px 34px #25163326}.eo{text-align:right;margin-top:10px}@media(max-width:700px){.emb{aspect-ratio:4/5}}.emb iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
@@ -57,10 +59,28 @@ footer{background:#251633;color:#fff;text-align:center;padding:36px 20px 0;overf
 .lk{display:flex;align-items:center;justify-content:space-between;gap:16px;background:#fff;border:1px solid var(--bd);border-radius:20px;padding:20px 24px;text-decoration:none;box-shadow:0 6px 20px #2516330d;transition:.2s;margin-top:8px}.lk:hover{transform:translateY(-3px);border-color:var(--pr)}.lk b{display:block;font:600 18px Poppins;color:var(--tx)}.lk small{color:var(--t2)}.lk i{font-style:normal;background:var(--pr);color:#fff;border-radius:30px;padding:10px 20px;font:600 14px Poppins;white-space:nowrap}.okk{color:#226B38;font-weight:600}@media(max-width:600px){.lk{flex-direction:column;align-items:flex-start}}
 .gal{display:flex;gap:22px;overflow-x:auto;padding:10px 4px 18px;scroll-snap-type:x mandatory;justify-content:flex-start}.gal::-webkit-scrollbar{height:8px}.gal::-webkit-scrollbar-thumb{background:#ffffff40;border-radius:4px}.gs{flex:none;width:220px;scroll-snap-align:center;text-decoration:none;color:#fff;margin:0 auto}.gs .pi{border-radius:30px;overflow:hidden;border:5px solid #120a1a;background:#000;aspect-ratio:390/844;box-shadow:0 16px 40px #0007;transition:.2s}.gs:hover .pi{transform:translateY(-6px)}.gs img{width:100%;height:100%;display:block;object-fit:cover}.gs span{display:block;margin-top:10px;font:600 13px Poppins}.ic{display:block;position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--bd);box-shadow:0 8px 28px #2516331a;text-decoration:none;margin-top:8px;background:#fff}.ic img{width:100%;display:block}.ic span{display:block;padding:12px 18px;font:600 14px Poppins;color:var(--pl)}
 .info{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}.info div{background:#2A1B38;border-radius:16px;padding:12px 18px}.info b{display:block;font:700 22px Poppins;color:#F3AD92}.info small{color:#C9B7D6}
+.eyebrow{display:block;font:700 12px Poppins;letter-spacing:.12em;text-transform:uppercase;color:var(--pr);margin-bottom:6px}
+.pnum{font:700 22px Poppins;color:var(--pr);line-height:1.1;margin-bottom:8px}
+.tm-hd{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:10px;margin:40px 0 16px}
+.tm-hd h3{font:600 22px Poppins;color:var(--pl);margin:0}
+.tm-hd small{color:var(--t2);font-size:13px}
+.tm-card{text-align:center;padding:22px 16px}
+.tm-av{width:58px;height:58px;border-radius:50%;margin:0 auto 12px;background:#F1E9F5;border:1.5px solid #D9C4E6;color:var(--pl);display:grid;place-items:center}
+.tm-card b{display:block;font:600 15px Poppins;color:var(--tx);line-height:1.3}
+.tm-card small{display:block;color:var(--t2);font-size:12.5px;margin-top:4px}
+.kb-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:14px}
+@media(max-width:760px){.kb-grid{grid-template-columns:1fr}}
+.kb-a{background:#FFF7EE;border:1px solid #F3D5BC;border-radius:16px;padding:18px 20px}
+.kb-a b{display:block;font:600 15px Poppins;color:var(--bt);margin-bottom:6px}
+.kb-b{background:#F2ECF7;border:1px solid #D8C7E8;border-radius:16px;padding:18px 20px}
+.kb-b b{display:block;font:600 15px Poppins;color:var(--pl);margin-bottom:6px}
+.kb-a p,.kb-b p{color:var(--t2);font-size:14px;margin:0}
+.kb-ft{margin-top:16px;padding-top:12px;border-top:1px solid var(--bd);font-size:13px;color:var(--t2)}
+#profil-proyek .st h2:after{margin:10px 0 0}
 </style>
 </head>
 <body>
-<header id="hd"><a class="lg" href="#top"><svg id="lg0" width="34" height="34" viewBox="0 0 100 100"></svg><span>UMKM’Z</span></a><nav><a href="#empathize">Empathize</a><a href="#define">Define</a><a href="#ideate">Ideate</a><a href="#prototype">Prototype</a><a href="#test" id="nt">Test</a></nav></header>
+<header id="hd"><a class="lg" href="#top"><svg id="lg0" width="34" height="34" viewBox="0 0 100 100"></svg><span>UMKM’Z</span></a><nav><a href="#profil-proyek">Profil</a><a href="#empathize">Empathize</a><a href="#define">Define</a><a href="#ideate">Ideate</a><a href="#prototype">Prototype</a><a href="#test" id="nt">Test</a></nav></header>
 
 <div class="hero" id="top">
   <div id="fx"></div>
@@ -81,6 +101,57 @@ footer{background:#251633;color:#fff;text-align:center;padding:36px 20px 0;overf
     <div class="gl"><i>🌸</i><div><b>Identitas Bloom</b><small>Palet koral dan plum yang hangat, terasa lokal, dan berbeda dari aplikasi pesan antar.</small></div></div>
   </div>
 </div></div>
+
+<section class="c alt" id="profil-proyek"><div class="w">
+  <div class="st" style="text-align:left;margin-bottom:28px">
+    <span class="eyebrow">Ringkasan Studi Kasus</span>
+    <h2 class="pf" style="margin:0">Profil Proyek</h2>
+  </div>
+
+  <div class="g4">
+    <div class="card">
+      <div class="pnum">01</div>
+      <h3 class="pf">Produk</h3>
+      <p style="color:var(--t2);font-size:14.5px"><b>UMKM’Z</b>, aplikasi direktori informasi UMKM lokal Madiun untuk menelusuri kategori Makanan, Minuman, Jasa, Busana, Pertanian, dan Perlengkapan serta menghubungkan pembeli dan pelaku usaha secara praktis.</p>
+    </div>
+    <div class="card">
+      <div class="pnum">02</div>
+      <h3 class="pf">Pengguna Sasaran</h3>
+      <p style="color:var(--t2);font-size:14.5px">Dua sisi pengguna: masyarakat lokal pencari kuliner, minuman, atau jasa sekitar, serta pelaku UMKM lokal yang ingin menampilkan katalog toko dan promo secara ringan.</p>
+    </div>
+    <div class="card">
+      <div class="pnum">03</div>
+      <h3 class="pf">Masalah Awal</h3>
+      <p style="color:var(--t2);font-size:14.5px">Pengguna kesulitan menemukan informasi UMKM yang lengkap dan terbarui (alamat, jam buka, harga, menu, kontak), sementara pelaku UMKM belum punya wadah promosi terpusat yang ringan.</p>
+    </div>
+    <div class="card">
+      <div class="pnum">04</div>
+      <h3 class="pf">Tujuan Perancangan</h3>
+      <p style="color:var(--t2);font-size:14.5px">Merancang satu wadah informasi UMKM yang hangat dan jelas: pengguna mudah mencari, memfilter, menyimpan favorit, dan melihat promo, sementara penjual mudah mempromosikan usahanya.</p>
+    </div>
+  </div>
+
+  <div class="tm-hd">
+    <h3 class="pf">Tim Proyek</h3>
+    <small>Perancangan UI/UX · Teknologi Rekayasa Perangkat Lunak · Politeknik Negeri Madiun</small>
+  </div>
+  <div class="g5" id="teamGrid"></div>
+
+  <div class="card" style="margin-top:20px">
+    <h3 class="pf" style="margin-bottom:4px">Kontribusi Tim</h3>
+    <div class="kb-grid">
+      <div class="kb-a">
+        <b>Dikerjakan bersama oleh seluruh anggota</b>
+        <p>Proses wawancara, Empathize, Define, Ideate (HMW, brainstorming, sketsa, flowchart, wireflow, wireframe), Test, dan Refleksi.</p>
+      </div>
+      <div class="kb-b">
+        <b>Prototipe &amp; UI Kit</b>
+        <p>Dikerjakan oleh Wahyu Zizi Febriani R.</p>
+      </div>
+    </div>
+    <div class="kb-ft">Perancangan UI/UX · Teknologi Rekayasa Perangkat Lunak · Politeknik Negeri Madiun · Dosen: Rahmania Kumalasari, S.Kom., M.Kom.</div>
+  </div>
+</div></section>
 
 <section class="c" id="empathize"><div class="w">
   <div class="st"><h2 class="pf">1. Empathize</h2><p>Untuk memahami kebutuhan dan frustrasi pengguna, kami melakukan wawancara kualitatif dengan 5 narasumber: 3 pelaku UMKM dan 2 pembeli, pada 3 Oktober 2026.</p></div>
@@ -125,11 +196,9 @@ footer{background:#251633;color:#fff;text-align:center;padding:36px 20px 0;overf
 /* ===== ISI/UBAH DI SINI ===== */
 const CONFIG={
  figma:{file:'3oPTpagAtVCKsLZoVveEis',name:'UI-Kit---Prototype',proto:'77-2',kit:'0-1'},
- // Tempel link Figma/FigJam per papan: di Figma pilih frame/papan, tekan Ctrl+L (Copy link to selection), lalu tempel di sini.
- // Boleh dikosongkan: bagian embed otomatis disembunyikan. File Figma harus 'Anyone with the link can view'.
- images:{}, // opsional: gambar per papan riset, mis. {persona:'img/persona.png', journey:'img/journey.png'} (export PNG dari Figma)
- mode:'embed', // 'embed' = file Figma tampil langsung di halaman (pengunjung bisa zoom dan buka) | 'link' = hanya kartu tombol ke Figma
- heroImages:['img/screens/b1-beranda.webp','img/screens/b8-minuman.webp','img/screens/c1-detail-produk.webp','img/screens/d3-profil.webp'], // contoh: ['img/beranda.png','img/kategori.png','img/detail.png','img/profil.png'] (export PNG dari Figma, taruh di repo)
+ images:{},
+ mode:'embed',
+ heroImages:['img/screens/b1-beranda.webp','img/screens/b8-minuman.webp','img/screens/c1-detail-produk.webp','img/screens/d3-profil.webp'],
  screens:[
   ['img/screens/a1-splash.webp','Splash','Registrasi & Login'],
   ['img/screens/a2-daftar-peran.webp','Daftar: pilih peran','Registrasi & Login'],
@@ -168,8 +237,19 @@ const CONFIG={
   ['img/screens/e5-template.webp','Template konten','Penjual'],
   ['img/screens/e6-template-validasi.webp','Template konten: validasi','Penjual'],
   ['img/screens/e7-usaha-berhasil.webp','Usaha berhasil ditampilkan','Penjual']],
- boards:{empathize:'',persona:'',journey:'',define:'',kompetitor:'',prioritas:'',crazy8:'',lowfi:'',flow:'',ia:'',kit:'https://www.figma.com/design/3oPTpagAtVCKsLZoVveEis/UI-Kit---Prototype?node-id=0-1'},
- // Bagian Test tampil otomatis jika 'tasks' terisi
+ boards:{
+  empathize:'https://www.figma.com/design/3oPTpagAtVCKsLZoVveEis/UI-Kit---Prototype?node-id=165-30&p=f&t=0aUa1cCCWoeVppVu-0',
+  persona:'https://www.figma.com/design/3oPTpagAtVCKsLZoVveEis/UI-Kit---Prototype?node-id=170-31&t=mm9DyMmshDO0ghl6-0',
+  journey:'https://www.figma.com/design/60p24NlspZIn6Qds2a8hY6/Journey-Map-Template--Community-?node-id=1-1315&p=f&t=Xy01zzYEFQAkioY0-0',
+  define:'https://www.figma.com/design/60p24NlspZIn6Qds2a8hY6/Journey-Map-Template--Community-?node-id=116-1333&p=f&t=QyTVBcKhAh3U5Wx2-0',
+  kompetitor:'https://www.figma.com/design/3oPTpagAtVCKsLZoVveEis/UI-Kit---Prototype?node-id=170-327&t=0aUa1cCCWoeVppVu-0',
+  prioritas:'https://www.figma.com/design/3oPTpagAtVCKsLZoVveEis/UI-Kit---Prototype?node-id=170-298&t=mm9DyMmshDO0ghl6-0',
+  sketsa:'https://www.figma.com/design/VNkKpVNGmdZTonYwhFJcD0/Brainstorming?node-id=1-45&t=MAhFjxKGrvDbL2wI-0',
+  lowfi:'https://www.figma.com/design/VNkKpVNGmdZTonYwhFJcD0/Brainstorming?node-id=0-1&p=f&t=3fpcwOgmg62p1Vbw-0',
+  flow:'https://www.figma.com/design/3oPTpagAtVCKsLZoVveEis/UI-Kit---Prototype?node-id=281-4453&p=f&t=y9uWH1xzcyyQGV3X-0',
+  ia:'https://www.figma.com/design/WfTMKqWHYGCwysdNkdHEnY/INFORMATION-ARCHITECTURE?node-id=1-72&t=WvuBgwZn9I23NUNi-0',
+  kit:'https://www.figma.com/design/3oPTpagAtVCKsLZoVveEis/UI-Kit---Prototype?node-id=47-1223&t=0aUa1cCCWoeVppVu-0'
+ },
  test:{
   intro:'Saya berfokus pada kemudahan alur utama aplikasi: memastikan pengguna dapat mendaftar, menemukan UMKM, melihat detail dan promo, serta membuka toko tanpa kendala.',
   metode:'Usability testing kualitatif',teknik:'Task-based testing dan masukan langsung dari pengguna',responden:'1 orang',
@@ -184,11 +264,13 @@ const CONFIG={
 const $=s=>document.querySelector(s),F=CONFIG.figma,esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const FURL=t=>`https://www.figma.com/${t}/${F.file}/${F.name}?node-id=`;
 const protoUrl=FURL('proto')+F.proto+'&scaling=scale-down&content-scaling=fixed&page-id=0%3A1',kitUrl=FURL('design')+F.kit;
-const TT={empathize:'Papan Riset (Empathize)',persona:'Persona Narasumber',journey:'User Journey Map',define:'Define: Problem Statement & HMW',kompetitor:'Competitive Analysis',prioritas:'Prioritization Matrix',crazy8:'Crazy 8’s & Brainstorming',lowfi:'Low-Fidelity Sketches',flow:'User Flow',ia:'Information Architecture',kit:'UI Kit & Design System'};
+const TT={empathize:'Papan Riset (Empathize)',persona:'Persona Narasumber',journey:'User Journey Map',define:'Define: Problem Statement & HMW',kompetitor:'Competitive Analysis',prioritas:'Prioritization Matrix',sketsa:'Sketsa',lowfi:'Low-Fidelity Sketches',flow:'User Flow',ia:'Information Architecture',kit:'UI Kit & Design System'};
 const OWN=['flow','ia','kit'];
 const emb=(u,k)=>{const im=(CONFIG.images||{})[k];if(!u&&!im)return '';const H=OWN.includes(k)?'':`<h3 class="sub pf">${TT[k]||''}</h3>`;const lk=`<a class="lk" href="${esc(u)}" target="_blank" rel="noopener"><span><b>${TT[k]||'Papan Figma'}</b><small>Buka papan ini langsung di Figma</small></span><i>Buka di Figma ↗</i></a>`;if(im)return H+`<a class="ic" href="${esc(u||im)}" target="_blank" rel="noopener"><img src="${esc(im)}" alt="${TT[k]||''}" loading="lazy"><span>${TT[k]||''} ${u?'· Buka di Figma ↗':''}</span></a>`;if(CONFIG.mode!='embed')return H+lk;return H+`<div class="emb"><iframe src="${u.replace('www.figma.com','embed.figma.com')}${u.includes('?')?'&':'?'}embed-host=share" allowfullscreen loading="lazy" title="${TT[k]||'Figma'}"></iframe></div><p class="eo"><a class="chip" href="${esc(u)}" target="_blank" rel="noopener" style="text-decoration:none">Buka di Figma ↗</a></p>`};
 const L=(id)=>{let a='',f='';for(let i=0;i<5;i++){const c=i%2?'#F9D3C3':'#E0643F',l=22+11.2*i,m=14+14.4*i;a+=`<path d="M${l} 32h11.2L${m+14.4} 54H${m}z" fill="${c}"/><path d="M${m} 54a7.2 7.2 0 0 0 14.4 0z" fill="${c}"/>`;f+=`<ellipse cx="50" cy="10.5" rx="5.2" ry="7.5" fill="#E0643F" transform="rotate(${72*i} 50 18)"/>`}$(id).innerHTML=`<rect x="20" y="58" width="60" height="36" rx="3" fill="#251633"/><rect x="42" y="72" width="16" height="22" rx="3" fill="#F8F0E3"/>${a}${f}<circle cx="50" cy="18" r="4.6" fill="#F5B800"/>`};
 L('#lg0');L('#lg1');
+const TEAM=[['Nadya Nur Kamila','TRPL 3B'],['Viola Puspa Kirana','TRPL 3B'],['Lathifah Widya Zahra','TRPL 3B'],['Tiara Maya','TRPL 3B'],['Wahyu Zizi F.R','TRPL 3B']];
+$('#teamGrid').innerHTML=TEAM.map(m=>`<div class="card tm-card"><div class="tm-av"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-3.3 3.6-6 8-6s8 2.7 8 6"/></svg></div><b>${esc(m[0])}</b><small>${esc(m[1])}</small></div>`).join('');
 const FL=(x,y,r,c,cc)=>{let p='';for(let i=0;i<6;i++)p+=`<ellipse cx="50" cy="26" rx="17" ry="25" transform="rotate(${i*60} 50 50)"/>`;return `<svg class="fl" viewBox="0 0 100 100" style="left:${x};top:${y};width:${r}px;height:${r}px"><g fill="${c}">${p}</g><circle cx="50" cy="50" r="13" fill="${cc}"/></svg>`};
 $('#fx').innerHTML=FL('-60px','90px',280,'#7A4592','#E0643F')+FL('calc(100% - 200px)','60px',320,'#7A4592','#F5B800')+FL('calc(100% - 120px)','55%',200,'#E0643F','#FDEDE6')+FL('6%','62%',140,'#E0643F','#FDEDE6');
 CONFIG.heroImages.length?$('#phs').innerHTML=CONFIG.heroImages.map(s=>`<div class="ph"><img src="${esc(s)}" alt="Tampilan UMKM’Z" loading="lazy"></div>`).join(''):$('#phs').remove();
@@ -215,7 +297,7 @@ $('#i1').innerHTML=sub('Crazy 8’s &amp; Brainstorming','crazy8');$('#i2').inne
 const fl=a=>a.map(x=>`<span class="chip">${x}</span>`).join('<span class="ar">→</span>');
 $('#uf').innerHTML=`<p><b>Alur pembeli</b></p><p>${fl(['Splash','Daftar','Login','Beranda','Kategori','Detail UMKM','Promo','Detail produk','Favorit','Profil'])}</p><p style="margin-top:14px"><b>Alur penjual</b></p><p>${fl(['Profil','Template konten','Kirim','Usaha berhasil','Dashboard','Produk saya','Tambah produk','Buat promo'])}</p>`;
 $('#ia').innerHTML=[['Akun',['Splash','Daftar (pilih peran, data akun)','Akun berhasil dibuat','Login','Lupa password']],['Pembeli',['Beranda','Jelajah: pencarian, 6 kategori, filter','Detail UMKM: Produk, Tentang, Ulasan','Promo dan diskon','Detail produk, Tulis ulasan','Favorit','Profil, Edit profil']],['Penjual',['Dashboard toko','Produk saya','Tambah produk','Buat promo','Template konten (buka toko)','Usaha berhasil ditampilkan']]].map(c=>`<div class="card"><h3 class="pf">${c[0]}</h3><ul>${list(c[1])}</ul></div>`).join('');
-$('#sw').innerHTML=[['#E0643F','Koral'],['#C24A25','Koral tua'],['#5C2E75','Plum'],['#251633','Plum gelap'],['#F8F0E3','Krem'],['#F5B800','Emas'],['#2E8847','Success']].map(c=>`<div style="background:${c[0]};${c[0]=='#F8F0E3'?'color:#251633':''}">${c[1]}<br>${c[0]}</div>`).join('');
+$('#sw').innerHTML=[['#E0643F','Koral'],['#C24A25','Koral tua'],['#5C2E75','Plum'],['#251633','Plum gelap'],['#F8F0E3','Krem']].map(c=>`<div style="background:${c[0]};${c[0]=='#F8F0E3'?'color:#251633':''}">${c[1]}<br>${c[0]}</div>`).join('');
 // ---- prototype tabs ----
 $('#pFe').innerHTML=`<div class="pfm"><iframe src="${protoUrl.replace('www.figma.com','embed.figma.com')}&embed-host=share&hide-ui=1" allowfullscreen title="Prototype UMKM’Z di Figma"></iframe></div>`;
 const G=[...new Set(CONFIG.screens.map(s=>s[2]))];let gi=0;
@@ -228,7 +310,7 @@ $('#tt').innerHTML=`<div class="g2" style="margin-top:0;align-items:start"><div>
  <div class="g2"><div class="card"><h3 class="pf">Feedback Pengguna</h3><ul>${list(T.feedback.map(esc))}</ul></div><div class="card"><h3 class="pf">Hasil &amp; Perbaikan</h3><ul>${list(T.perbaikan.map(esc))}</ul></div></div>
  <div class="card" style="margin-top:20px;background:#EAF6EC"><h3 class="pf" style="color:#226B38">Kesimpulan</h3><p>${esc(T.kesimpulan)}</p></div>`}else $('#nt').style.display='none';
 // ---- creator ----
-const C=CONFIG.creator,ln=C.links,ic={linkedin:'in',instagram:'ig',github:'gh'};
+const C=CONFIG.creator,ln=C.links;
 $('#cr').innerHTML=`<div class="av">${C.foto?`<img src="${esc(C.foto)}" alt="${esc(C.nama)}">`:esc(C.nama[0])}</div><b class="pf" style="font-size:20px">${esc(C.nama)}</b><p style="color:var(--t2);font-size:14px">${esc(C.nim)}</p><div style="margin-top:12px">${Object.keys(ln).filter(k=>ln[k]).map(k=>`<a class="chip" href="${esc(ln[k])}" target="_blank" rel="noopener" style="text-decoration:none">${k}</a>`).join('')}</div>`;
 $('#cf').innerHTML=`Designed with ♥ by ${esc(C.nama)}`;
 </script>
